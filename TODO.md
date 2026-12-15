@@ -11,7 +11,7 @@
 | Étudiant 2 : numéro étudiant | ETU004801 |
 | Étudiant 2 : user Git | jeansimeo |
 | SGBD choisi (MySQL ou PostgreSQL) | sqllite|
-| Lien du dépôt Git | |
+| Lien du dépôt Git |https://github.com/princis-iriantsoa/TD-ecommerce-etudiant.git |
 | Date de dernière mise à jour | 15/12/2026|
 
 
