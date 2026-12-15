@@ -16,12 +16,12 @@
 
 
 
-## plan de marche
+## plan de marche  les fait pour le moment sont 2.0 jusque a 2.4 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [x] | Étape 0 : FlightPHP, layout, header, footer, `page()` | ETU004653 | Fait | |
-| [ ] | Étape 1 : table `categorie` + menu dynamique | ETU004801 | | À pousser en premier |
-| [ ] | Étape 2 : table `produit` + liste par catégorie | ETU004653 | | |
+| [x] | Étape 0 : installation FlightPHP, layout, header, footer, `page()` | ETU004653 | Fait | |
+| [ ] | Étape 1 : strucuture verification | ETU004801 | |  |
+| [ ] | Étape 2 : point d entre public/index  | ETU004801 | | |
 | [ ] | Étape 3 : fiche produit | ETU004653 | | |
 | [ ] | Étape 4 : backoffice liste + ajout produit | ETU004653 | | |
 | [ ] | Étape 5 : modification produit | ETU004801 | | |
