@@ -1,11 +1,17 @@
+
 <?php
 
-function liste_categories() {
+/**
+ * Récupère toutes les catégories enregistrées
+ * dans la base de données.
+ */
+function liste_categories(): array
+{
     $db = Flight::db();
 
-    $sql = "SELECT * FROM categorie";
+    $sql = "SELECT id, nom FROM categorie ORDER BY id ASC";
 
     $stmt = $db->query($sql);
 
-    return $stmt->fetchAll();
+    return $stmt->fetchAll(PDO::FETCH_ASSOC);
 }

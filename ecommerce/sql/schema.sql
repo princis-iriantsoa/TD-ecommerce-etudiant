@@ -1,7 +1,23 @@
-CREATE TABLE categorie (
+
+CREATE TABLE IF NOT EXISTS categorie (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
     nom TEXT NOT NULL
 );
 
 INSERT INTO categorie (nom)
-VALUES ('Men''s'), ('Women''s'), ('Kid''s');
+SELECT 'Men''s'
+WHERE NOT EXISTS (
+    SELECT 1 FROM categorie WHERE nom = 'Men''s'
+);
+
+INSERT INTO categorie (nom)
+SELECT 'Women''s'
+WHERE NOT EXISTS (
+    SELECT 1 FROM categorie WHERE nom = 'Women''s'
+);
+
+INSERT INTO categorie (nom)
+SELECT 'Kid''s'
+WHERE NOT EXISTS (
+    SELECT 1 FROM categorie WHERE nom = 'Kid''s'
+);
