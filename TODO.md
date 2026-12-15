@@ -31,4 +31,16 @@
 | [x] | verification  | ETU004653 + ETU004801 | | |
 
 
-##  3 +  pas terminer
+
+## 3.1 – Gestion des catégories
+
+| ✔ | Tâche | Qui | Statut | Remarque |
+|---|---|---|---|---|
+| [x] | Créer la table `categorie` dans SQLite | ETU004801 | À faire | |
+| [x] | Insérer les catégories initiales | ETU004801 | À faire | Men's, Women's, Kid's |
+| [x] | Créer le modèle `categorie.php` | ETU004801 | À faire | |
+| [x] | Développer la fonction `liste_categories()` | ETU004801 | À faire | Récupération depuis SQLite |
+| [x] | Charger le modèle dans `public/index.php` | ETU004653 | À faire | |
+| [x] | Modifier la fonction `page()` dans `helpers.php` | ETU004653 | À faire | Transmettre les catégories |
+| [x] | Modifier le menu dans `header.php` | ETU004653 | À faire | Affichage avec `foreach` |
+
