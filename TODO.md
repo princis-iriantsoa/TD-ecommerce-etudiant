@@ -25,7 +25,10 @@
 | [x] | Étape 3 : layout| ETU004653 | | |
 | [x] | Étape 4 : separation heder footer contenue | ETU004653 | | |
 | [x] | Étape 5 : modification produit | ETU004801 | | |
-| [x] | Étape 6 : verification chemin | ETU004801 | | |
+| [x] | Étape 6 : verification chemin  assets/css/  | ETU004801 | | |
 | [x] | Étape 7 : products.html (liste) et single-product.html | ETU004801 | | |
-| [x] | Étape 7 : validations produit | ETU004653 | |  |
+| [x] | Étape 7 : chemin comme /assets/css/bootstrap.min.css| ETU004653 | |  |
 | [x] | verification  | ETU004653 + ETU004801 | | |
+
+
+##  3 +  pas terminer
