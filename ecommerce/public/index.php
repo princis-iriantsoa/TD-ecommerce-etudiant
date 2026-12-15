@@ -1,6 +1,7 @@
 <?php
 // public/index.php  (point d'entrée unique)
 require __DIR__ . '/../vendor/autoload.php';
+require __DIR__ . '/../app/helpers.php';
 
 Flight::set('flight.views.path', __DIR__ . '/../app/views');
 
@@ -10,7 +11,7 @@ Flight::register('db', 'PDO', ['sqlite:' . __DIR__ . '/../data/shop.db'], functi
 });
 
 Flight::route('/', function () {
-    Flight::render('home', ['titre' => 'Accueil']);
+    page('home', ['titre' => 'Accueil']);
 });
 
 Flight::start();
