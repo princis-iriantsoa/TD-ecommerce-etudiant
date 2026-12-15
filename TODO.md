@@ -20,12 +20,12 @@
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
 | [x] | Étape 0 : installation FlightPHP, layout, header, footer, `page()` | ETU004653 | Fait | |
-| [ ] | Étape 1 : strucuture verification | ETU004801 | |  |
-| [ ] | Étape 2 : point d entre public/index  | ETU004801 | | |
-| [ ] | Étape 3 : fiche produit | ETU004653 | | |
-| [ ] | Étape 4 : backoffice liste + ajout produit | ETU004653 | | |
-| [ ] | Étape 5 : modification produit | ETU004801 | | |
-| [ ] | Étape 6 : suppression + photos multiples | ETU004801 | | |
-| [ ] | Étape 7 : CRUD catégorie | ETU004801 | | |
-| [ ] | Étape 7 : validations produit | ETU004653 | |  |
-| [ ] | Relecture du code + livrables Git | ETU004653 + ETU004801 | | |
+| [x] | Étape 1 : strucuture verification | ETU004801 | |  |
+| [x] | Étape 2 : point d entre public/index  | ETU004801 | | |
+| [x] | Étape 3 : layout| ETU004653 | | |
+| [x] | Étape 4 : separation heder footer contenue | ETU004653 | | |
+| [x] | Étape 5 : modification produit | ETU004801 | | |
+| [x] | Étape 6 : verification chemin | ETU004801 | | |
+| [x] | Étape 7 : products.html (liste) et single-product.html | ETU004801 | | |
+| [x] | Étape 7 : validations produit | ETU004653 | |  |
+| [x] | verification  | ETU004653 + ETU004801 | | |
